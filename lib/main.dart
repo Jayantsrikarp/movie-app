@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'screens/splash_screen.dart';
 import 'core/theme.dart';
+import 'screens/splash_screen.dart';
+
 
 
 void main() {
@@ -18,7 +19,7 @@ return MaterialApp(
 title: 'Movies App',
 debugShowCheckedModeBanner: false,
 theme: AppTheme.lightTheme,
-home: const SplashScreen(),
+home: SplashScreen(),
 );
 }
 }
